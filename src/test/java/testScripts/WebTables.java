@@ -43,7 +43,7 @@ public class WebTables extends baseSeleniumTest{
 			
 			List<WebElement> cells = rows.get(r).findElements(By.xpath(".//div[@class='rt-td']"));
 			boolean hasData = false; 
-
+			https://github.com/rose-moon/jenkinsTest.git
 			for(int c = 0; c<cells.size(); c++) {
 			
 			String cellElement = cells.get(c).getText().trim(); 
